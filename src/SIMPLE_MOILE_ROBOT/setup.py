@@ -35,6 +35,7 @@ setup(
     entry_points={
         'console_scripts': [
             "controller = SIMPLE_MOILE_ROBOT.ddr:main",
+            'ultra_threshold = SIMPLE_MOILE_ROBOT.ultra_threshold:main'
         ],
     },
 )
